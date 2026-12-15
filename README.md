@@ -1,3 +1,5 @@
+#请遵守fast_calib开源证书，仅供学术探讨<br>
+
 #fast_calib<br>
 
 #启动<br>
