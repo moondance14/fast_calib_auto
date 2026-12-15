@@ -1,0 +1,133 @@
+circle_test_node:
+  ros__parameters:
+    ##board param
+    marker_size: 0.16
+    delta_width_qr_center:  0.55
+    delta_height_qr_center: 0.35
+    delta_width_circles:    0.50
+    delta_height_circles:   0.40
+    circle_radius:          0.12
+    min_detected_markers:   3
+    output_path: "/home/agi/xyz_workspace/src/fast_calib_multi/output"
+    ##安装位置:1-左侧，-1-右侧
+    x_sign: 1
+
+    ##03left
+    fx: 1043.03
+    fy: 1044.01
+    cx: 940.218
+    cy: 503.313
+    k1: -0.310556
+    k2: 0.068079
+    p1: 0.002681
+    p2: 0.000702
+    ##05l
+    # fx: 1059.816370
+    # fy: 1061.429476
+    # cx: 952.152298
+    # cy: 520.431992
+    # k1: -0.304725
+    # k2: 0.063215
+    # p1: 0.002179
+    # p2: 0.000366
+
+    # image_paths:
+      ##03l
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/2m_left.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/2m_mid.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/2m_right.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/3_5m_left.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/3_5m_mid.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/3_5m_right.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/4_5m_left.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/4_5m_mid.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/4_5m_right.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/5_5m_left.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/5_5m_mid.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/5_5m_right.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/6_5m_mid.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/6_5m_right.png"
+      ##05l
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/3_5m_mid.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/3_5m_right.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/3m_mid.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/3m_right.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/4m_left.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/4m_mid.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/4m_right.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/5m_left.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/5m_right.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/6m_left.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/6m_mid.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/6m_right.png"
+    bag_paths:
+      ##03l
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/2m_left.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/2m_mid.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/2m_right.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/3_5m_left.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/3_5m_mid.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/3_5m_right.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/4_5m_left.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/4_5m_mid.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/4_5m_right.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/5_5m_left.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/5_5m_mid.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/5_5m_right.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/6_5m_mid.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/6_5m_right.pcd"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/2m_mid.mcap"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/3_5m_mid.mcap"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/4_5m_mid.mcap"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/5_5m_mid.mcap"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/6_5m_mid.mcap"
+      ##05l
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/3_5m_mid.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/3_5m_right.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/3m_mid.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/3m_right.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/4m_left.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/4m_mid.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/4m_right.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/5m_left.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/5m_right.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/6m_left.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/6m_mid.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/6m_right.pcd"
+
+    lidar_topics:
+      # - "/pointcloud_left"
+      # - "/pointcloud_left"
+      # - "/pointcloud_left"
+      #- "/pointcloud_left"
+      #- "/pointcloud_left"
+      # - "/pointcloud_left"
+      # - "/pointcloud_left"
+      # - "/pointcloud_left"
+      # - "/pointcloud_left"
+      # - "/pointcloud_left"
+      # - "/pointcloud_left"
+      - "/pointcloud_left"
+      - "/pointcloud_left"
+      - "/pointcloud_left"
+      - "/pointcloud_left"
+      - "/pointcloud_left"
+
+    image_topics:
+      - "/video9/image_compressed"
+      - "/video9/image_compressed"
+      - "/video9/image_compressed"
+      - "/video9/image_compressed"
+      - "/video9/image_compressed"
+
+    ##03l
+    dist_mins: [2.0,  2.0, 2.0,  2.0,  2.0] #, 2.0,  2.0, 2.0,  2.0,  2.0] #, 2.0,  2.0, 2.0,  2.0]
+    dist_maxs: [7.0,  7.0, 7.0,  7.0,  7.0] #, 7.0,  7.0, 7.0,  7.0,  7.0] #, 7.0,  7.0, 7.0,  7.0]
+    intensity_mins: [50.0, 50.0, 50.0, 50.0, 50.0] #, 50.0, 50.0, 50.0, 50.0, 50.0] #, 50.0, 50.0, 50.0, 50.0]
+    ##05l
+    # dist_mins: [2.0,  2.0, 2.0,  2.0,  2.0, 2.0,  2.0, 2.0,  2.0,  2.0, 2.0]
+    # dist_maxs: [7.0,  7.0, 7.0,  7.0,  7.0, 7.0,  7.0, 7.0,  7.0,  7.0, 7.0]
+    # intensity_mins: [40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0, 40.0]
+    # dist_mins: [2.0,  2.0, 2.0,  2.0]
+    # dist_maxs: [7.0,  7.0, 7.0,  7.0]
+    # intensity_mins: [40.0, 40.0, 40.0, 40.0]

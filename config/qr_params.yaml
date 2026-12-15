@@ -1,0 +1,218 @@
+fast_calib_node:
+  ros__parameters:
+    ##03left
+    # fx: 1043.03
+    # fy: 1044.01
+    # cx: 940.218
+    # cy: 503.313
+    # k1: -0.310556
+    # k2: 0.068079
+    # p1: 0.002681
+    # p2: 0.000702
+    ##03right
+    fx: 1098.27
+    fy: 1101.61
+    cx: 945.133
+    cy: 513.478
+    k1: -0.323279
+    k2: 0.073351
+    p1: 0.004302
+    p2: 0.000857
+    ##05l
+    # fx: 1059.816370
+    # fy: 1061.429476
+    # cx: 952.152298
+    # cy: 520.431992
+    # k1: -0.304725
+    # k2: 0.063215
+    # p1: 0.002179
+    # p2: 0.000366
+    ##05right
+    # fx: 1071.73
+    # fy: 1076.8
+    # cx: 956.235
+    # cy: 515.653
+    # k1: -0.320786
+    # k2: 0.074923
+    # p1: 0.001235
+    # p2: 0.000774
+
+    ##board param
+    marker_size: 0.16
+    delta_width_qr_center:  0.55
+    delta_height_qr_center: 0.35
+    delta_width_circles:    0.50
+    delta_height_circles:   0.40
+    circle_radius:          0.12
+    min_detected_markers:   3
+
+    output_path: "/home/agi/xyz_workspace/src/fast_calib_multi/output"
+
+    image_paths:
+      ##03l
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/2m_mid.png"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/3_5m_mid.png"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/4_5m_mid.png"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/5_5m_mid.png"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/6_5m_mid.png"
+      ##03r
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/3m_left.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/3m_mid.png"
+      # #- "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/3m_right.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/3_5m_left.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/3_5m_mid.png"
+      # #- "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/3_5m_right.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/4m_left.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/4m_mid.png"
+      # #- "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/4m_right.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/5m_left.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/5m_mid.png"
+      # #- "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/5m_right.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/6m_left.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/6m_mid.png"
+      # #- "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/6m_right.png"
+      ##05l
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_3_5m.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_3_5mr.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_4m.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_4ml.png"
+      # #- "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_4mr.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_5ml.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_5mr.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_6m.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_6ml.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_6mr.png"
+      ##05r
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/3m_left_0.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/3m_mid_0.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/4m_left_0.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/4m_mid_0.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/4m_right_0.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/5m_left_0.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/5m_mid_0.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/5m_right_0.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/6m_left_0.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/6m_mid_0.png"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/6m_right_0.png"
+
+    bag_paths:
+      ##03l
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/2m_mid.pcd"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/3_5m_mid.pcd"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/4_5m_mid.pcd"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/5_5m_mid.pcd"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/6_5m_mid.pcd"
+      ##03r
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/3m_left.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/3m_mid.pcd"
+      # #- "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/3m_right.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/3_5m_left.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/3_5m_mid.pcd"
+      # #- "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/3_5m_right.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/4m_left.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/4m_mid.pcd"
+      # #- "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/4m_right.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/5m_left.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/5m_mid.pcd"
+      # #- "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/5m_right.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/6m_left.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/6m_mid.pcd"
+      # #- "/home/agi/xyz_workspace/src/fast_calib_multi/data/03r/6m_right.pcd"
+      ##05l
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_3_5m.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_3_5mr.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_4m.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_4ml.pcd"
+      # #- "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_4mr.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_5ml.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_5mr.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_6m.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_6ml.pcd"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05l/05l_6mr.pcd"
+      ##05r
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/3m_left_0.mcap"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/3m_mid_0.mcap"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/4m_left_0.mcap"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/4m_mid_0.mcap"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/4m_right_0.mcap"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/5m_left_0.mcap"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/5m_mid_0.mcap"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/5m_right_0.mcap"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/6m_left_0.mcap"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/6m_mid_0.mcap"
+      # - "/home/agi/xyz_workspace/src/fast_calib_multi/data/05r/6m_right_0.mcap"
+
+    lidar_topics:
+      - "/pointcloud_left"
+      - "/pointcloud_left"
+      - "/pointcloud_left"
+      - "/pointcloud_left"
+      - "/pointcloud_left"
+      # - "/pointcloud_left"
+      # - "/pointcloud_left"
+      # - "/pointcloud_left"
+      # - "/pointcloud_left"
+      # - "/pointcloud_left"
+      # - "/pointcloud_right"
+      # - "/pointcloud_right"
+      # - "/pointcloud_right"
+      # - "/pointcloud_right"
+      # - "/pointcloud_right"
+      # - "/pointcloud_right"
+      # - "/pointcloud_right"
+      # - "/pointcloud_right"
+      # - "/pointcloud_right"
+      # - "/pointcloud_right"
+      # - "/pointcloud_right"
+      # - "/pointcloud_right"
+      # - "/pointcloud_right"
+      # - "/pointcloud_right"
+      # - "/pointcloud_right"
+    #顺序与上面路径数组严格一一对应，点云深度维度在Y轴，一般右侧套件为正值，左侧套件为负值
+    ##03l
+    x_mins: [-0.80, -0.79, -0.85, -0.81, -0.76]
+    x_maxs: [0.64,  0.65,  0.62,  0.66,  0.71]
+    y_mins: [2.63,  3.27,  4.45,  5.59,  6.33]
+    y_maxs: [2.81,  3.49,  4.63,  5.76,  6.50]
+    z_mins: [-1.10, -1.12, -1.14, -1.16, -1.18]
+    z_maxs: [-0.04, -0.07, -0.09, -0.11, -0.13]
+    # ##03r       3l,     3m,    3r,   3.5l,  3.5m,  3.5r,    4l,   4m,     4r,    5l,    5m,      5r     6l,   6m,     6r
+    # # x_mins: [1.91,  -0.87, -3.13, 2.06,  -0.87, -3.31,  2.20,  -0.86, -3.71,  2.51,  -0.93, -3.98,  2.86,  -0.98, -4.22]
+    # # x_maxs: [3.35,  0.58,  -1.76, 3.45,  0.60,  -1.96,  3.60,  0.59,  -2.34,  3.92,  0.56,  -2.60,  4.27,  0.50,  -2.80]
+    # # y_mins: [-3.07, -2.94, -2.70, -3.72, -3.47, -3.21,  -4.56, -4.00, -3.96,  -5.16, -5.11, -4.48,  -6.31, -6.09, -5.28]
+    # # y_maxs: [-2.76, -2.88, -2.20, -3.34, -3.42, -2.66,  -3.82, -3.93, -3.34,  -4.67, -4.98, -3.87,  -5.81, -5.92, -4.83]
+    # # z_mins: [-0.80, -0.88, -0.92, -0.81, -0.88, -0.95,  -0.80, -0.89, -0.98,  -0.82, -0.93, -1.00,  -0.83, -0.94, -1.03]
+    # # z_maxs: [0.24,  0.16,  0.10,  0.21,  0.15,  0.10,   0.24,  0.15,  0.08,   0.26,  0.15,  0.06,   0.26,  0.13,  0.04]
+    # x_mins: [1.91,  -0.87,  2.06,  -0.87,  2.20,  -0.86,  2.51,  -0.93,  2.86,  -0.98]
+    # x_maxs: [3.35,  0.58,   3.45,  0.60,   3.60,  0.59,   3.92,  0.56,   4.27,  0.50]
+    # y_mins: [-3.07, -2.94,  -3.72, -3.47,  -4.56, -4.00,  -5.16, -5.11,   -6.31, -6.09]
+    # y_maxs: [-2.76, -2.88,  -3.34, -3.42,  -3.82, -3.93,  -4.67, -4.98,  -5.81, -5.92]
+    # z_mins: [-0.80, -0.88,  -0.81, -0.88,  -0.80, -0.89,  -0.82, -0.93,  -0.83, -0.94]
+    # z_maxs: [0.24,  0.16,   0.21,  0.15,   0.24,  0.15,   0.26,  0.15,    0.26,  0.13]
+    ##05l  【3.5,   3.5r,  4,     4l,    4r，    5l,     5r,   6,      6l,     6r】
+    # x_mins: [-1.24, 0.48,  -1.25, -3.45, 0.69,  -4.11,  0.97,  -1.23,  -4.66, 1.21]
+    # x_maxs: [0.18,  1.88,  0.17,  -2.37, 2.10,  -2.90,  2.38,   0.19,  -3.36, 2.63]
+    # y_mins: [3.37,  2.82,  3.85,  2.17,  2.17,  3.10,   4.67,   5.89,  4.28,  5.86]
+    # y_maxs: [4.47,  3.39,  3.93,  3.13,  3.13,  3.90,   5.00,   6.03,  4.87,  6.17]
+    # z_mins: [-0.83, -0.80, -0.83, -0.84, -0.83, -0.82,  -0.84,  -0.85, -0.85, -0.87]
+    # z_maxs: [0.19,  0.20,  0.19,  0.18,  0.19,  0.20,   0.20,   0.19,  0.17,  0.17]
+    # x_mins: [-1.24, 0.48,  -1.25, -3.45,   -4.11,  0.97,  -1.23,  -4.66, 1.21]
+    # x_maxs: [0.18,  1.88,  0.17,  -2.37,   -2.90,  2.38,   0.19,  -3.36, 2.63]
+    # y_mins: [3.37,  2.82,  3.85,  2.17,    3.10,   4.67,   5.89,  4.28,  5.86]
+    # y_maxs: [4.47,  3.39,  3.93,  3.13,    3.90,   5.00,   6.03,  4.87,  6.17]
+    # z_mins: [-0.83, -0.80, -0.83, -0.84,   -0.82,  -0.84,  -0.85, -0.85, -0.87]
+    # z_maxs: [0.19,  0.20,  0.19,  0.18,    0.20,   0.20,   0.19,  0.17,  0.17]
+    ##05右【3l, 3m, 4l, 4m, 4r，5l, 5m, 5r, 6l, 6m, 6r】
+    # x_mins: [2.21,  -0.46, 2.60,  -0.60, -3.02, 1.84,  -0.71, -3.43, 2.30,  -0.84, -3.71]
+    # x_maxs: [3.60,  0.98,  3.94,  0.85,  -1.60, 3.24,  0.71,  -2.03, 3.63,  0.64,  -2.30]
+    # y_mins: [-3.20, -3.06, -4.30, -4.07, -4.20, -5.23, -5.33, -4.75, -6.40, -6.33, -5.89]
+    # y_maxs: [-2.70, -3.00, -3.70, -4.01, -3.60, -4.60, -5.27, -4.28, -5.85, -6.26, -5.47]
+    # z_mins: [-0.76, -0.80, -0.75, -0.78, -0.81, -0.76, -0.80, -0.83, -0.77, -0.79, -0.85]
+    # z_maxs: [0.25,  0.21,  0.26,  0.24,  0.21,  0.25,  0.22,  0.20,  0.26,  0.23,  0.19 ]
+    ##05r
+    # x_mins: [2.21,  2.60,  -0.60, -3.02, 1.84,  -0.71, -3.43, 2.30,  -0.84, -3.71]
+    # x_maxs: [3.60,  3.94,  0.85,  -1.60, 3.24,  0.71,  -2.03, 3.63,  0.64,  -2.30]
+    # y_mins: [-3.20, -4.30, -4.07, -4.20, -5.23, -5.33, -4.75, -6.40, -6.33, -5.89]
+    # y_maxs: [-2.70, -3.70, -4.01, -3.60, -4.60, -5.27, -4.28, -5.85, -6.26, -5.47]
+    # z_mins: [-0.76, -0.75, -0.78, -0.81, -0.76, -0.80, -0.83, -0.77, -0.79, -0.85]
+    # z_maxs: [0.25,  0.26,  0.24,  0.21,  0.25,  0.22,  0.20,  0.26,  0.23,  0.19 ]

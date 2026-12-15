@@ -1,0 +1,49 @@
+calib_node:
+  ros__parameters:
+    ##board param
+    marker_size: 0.16
+    delta_width_qr_center:  0.55
+    delta_height_qr_center: 0.35
+    delta_width_circles:    0.50
+    delta_height_circles:   0.40
+    circle_radius:          0.12
+    min_detected_markers:   3
+    output_path: "/home/agi/xyz_workspace/src/fast_calib_multi/output"
+    ##安装位置:1-左侧，-1-右侧
+    x_sign: 1
+
+    ##03left
+    fx: 1043.03
+    fy: 1044.01
+    cx: 940.218
+    cy: 503.313
+    k1: -0.310556
+    k2: 0.068079
+    p1: 0.002681
+    p2: 0.000702
+
+    bag_paths:
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/2m_mid.mcap"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/3_5m_mid.mcap"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/4_5m_mid.mcap"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/5_5m_mid.mcap"
+      - "/home/agi/xyz_workspace/src/fast_calib_multi/data/03l/6_5m_mid.mcap"
+
+    lidar_topics:
+      - "/pointcloud_left"
+      - "/pointcloud_left"
+      - "/pointcloud_left"
+      - "/pointcloud_left"
+      - "/pointcloud_left"
+
+    image_topics:
+      - "/video9/image_compressed"
+      - "/video9/image_compressed"
+      - "/video9/image_compressed"
+      - "/video9/image_compressed"
+      - "/video9/image_compressed"
+
+    ##03l
+    dist_mins: [2.0,  2.0, 2.0,  2.0,  2.0]
+    dist_maxs: [7.0,  7.0, 7.0,  7.0,  7.0]
+    intensity_mins: [50.0, 50.0, 50.0, 50.0, 50.0]
